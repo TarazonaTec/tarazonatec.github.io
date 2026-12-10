@@ -1,0 +1,2 @@
+# Publica la carpeta .well-known (Jekyll ignora las carpetas que empiezan con punto)
+include: [".well-known"]
