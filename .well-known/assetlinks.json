@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.terb.puzzleversus",
+      "sha256_cert_fingerprints": [
+        "3C:CB:F2:14:47:99:1E:E5:68:2A:69:0D:0D:91:6F:CE:A4:45:09:1B:98:F0:59:83:4A:CC:D8:D4:29:77:3F:76",
+        "75:6D:FB:E6:9B:79:89:CE:77:72:14:15:B3:10:5C:F2:DB:BB:EF:E1:5E:7C:52:0C:E2:E4:6D:2C:FB:4A:14:2A",
+        "3D:6B:83:4B:A8:EE:51:AA:14:2A:9D:D7:B2:EB:E3:F8:43:C8:F1:D7:36:64:C1:59:4E:6D:4D:0D:7F:53:23:ED"
+      ]
+    }
+  }
+]
